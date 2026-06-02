@@ -109,6 +109,6 @@ while True:
     elif main_choice == "4":
             print("Thoát chương trình. Hẹn gặp lại!")
             break
-else:
+    else:
         print("Lựa chọn không hợp lệ. Vui lòng nhập lại (1-4).")
         
